@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Strict Circle Drawing Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Can you draw a perfect circle around the center?</h1>
+
+  <div class="board">
+    <canvas id="canvas" width="600" height="600" aria-label="Drawing area"></canvas>
+  </div>
+
+  <!-- Modal that shows the score when user lifts finger / mouse -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Your Score</h2>
+      <div id="scoreValue" class="score-value">0%</div>
+      <div id="scoreDetails" class="score-details"></div>
+      <button id="tryAgainBtn" class="btn">Try Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
